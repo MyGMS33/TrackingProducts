@@ -1,24 +1,24 @@
 {
-  "last_run": "2026-12-04T10:16:22.945032+00:00",
+  "last_run": "2026-12-05T02:27:53.974460+00:00",
   "sources": {
     "bultex-energizing": {
       "status": "ok",
-      "checked_at": "2026-12-04T10:16:22.945032+00:00",
+      "checked_at": "2026-12-05T02:27:53.974460+00:00",
       "variants": 10
     },
     "tractive-dog-6-xl": {
       "status": "error",
-      "checked_at": "2026-12-04T10:16:22.945032+00:00",
+      "checked_at": "2026-12-05T02:27:53.974460+00:00",
       "error": "Page.wait_for_function: Timeout 30000ms exceeded."
     },
     "tractive-dog-6-xl-adventure": {
       "status": "error",
-      "checked_at": "2026-12-04T10:16:22.945032+00:00",
+      "checked_at": "2026-12-05T02:27:53.974460+00:00",
       "error": "Page.wait_for_function: Timeout 30000ms exceeded."
     },
     "soundboks-4": {
       "status": "ok",
-      "checked_at": "2026-12-04T10:16:22.945032+00:00",
+      "checked_at": "2026-12-05T02:27:53.974460+00:00",
       "variants": 2
     }
   }
